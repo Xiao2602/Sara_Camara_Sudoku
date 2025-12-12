@@ -1,0 +1,15 @@
+C:\Users\Camar\Desktop\projets\Projet-C#\bin\Debug\net9.0\Projet-C#.exe
+C:\Users\Camar\Desktop\projets\Projet-C#\bin\Debug\net9.0\Projet-C#.deps.json
+C:\Users\Camar\Desktop\projets\Projet-C#\bin\Debug\net9.0\Projet-C#.runtimeconfig.json
+C:\Users\Camar\Desktop\projets\Projet-C#\bin\Debug\net9.0\Projet-C#.dll
+C:\Users\Camar\Desktop\projets\Projet-C#\bin\Debug\net9.0\Projet-C#.pdb
+C:\Users\Camar\Desktop\projets\Projet-C#\obj\Debug\net9.0\Projet-C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Camar\Desktop\projets\Projet-C#\obj\Debug\net9.0\Projet-C#.AssemblyInfoInputs.cache
+C:\Users\Camar\Desktop\projets\Projet-C#\obj\Debug\net9.0\Projet-C#.AssemblyInfo.cs
+C:\Users\Camar\Desktop\projets\Projet-C#\obj\Debug\net9.0\Projet-C#.csproj.CoreCompileInputs.cache
+C:\Users\Camar\Desktop\projets\Projet-C#\obj\Debug\net9.0\Projet-C#.sourcelink.json
+C:\Users\Camar\Desktop\projets\Projet-C#\obj\Debug\net9.0\Projet-C#.dll
+C:\Users\Camar\Desktop\projets\Projet-C#\obj\Debug\net9.0\refint\Projet-C#.dll
+C:\Users\Camar\Desktop\projets\Projet-C#\obj\Debug\net9.0\Projet-C#.pdb
+C:\Users\Camar\Desktop\projets\Projet-C#\obj\Debug\net9.0\Projet-C#.genruntimeconfig.cache
+C:\Users\Camar\Desktop\projets\Projet-C#\obj\Debug\net9.0\ref\Projet-C#.dll
